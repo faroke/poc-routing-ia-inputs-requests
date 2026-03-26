@@ -1,0 +1,17 @@
+ROUTING RULES — Read carefully before selecting an endpoint.
+
+STEP 1: Determine the document's INTENT before matching an endpoint.
+- Does the document PROVIDE complete data for something new (intake form, registration, full profile)? → This is a CREATE (POST) intent.
+- Does the document ASK or SEARCH for information (query, request, "what is available?", "show me")? → This is a READ (GET) intent.
+- Does the document REQUEST CHANGES to something that already exists (correction, status update, transfer)? → This is an UPDATE (PUT) intent.
+- Does the document REQUEST REMOVAL or cancellation of something? → This is a DELETE intent.
+- Does the document EXPRESS INTENT TO ACQUIRE or reserve a specific, identified item? → This is an ORDER (POST /store/order) intent.
+
+STEP 2: Distinguish similar intents.
+- "I want to adopt" + asking what is available = SEARCH (GET), not an order.
+- "I want to adopt" + naming a specific pet + requesting reservation = ORDER (POST).
+- A document full of data about a new subject = CREATE, not a lookup.
+- A document referencing an existing ID and asking to retrieve it = READ, not a create.
+- A CSV with multiple purchase lines (product, quantity, price, customer) = ORDER (POST).
+
+STEP 3: Match the endpoint using the intent from steps 1-2 and the endpoint descriptions.

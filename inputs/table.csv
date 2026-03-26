@@ -1,0 +1,6 @@
+export_date,internal_ref,product_id,sku,product_name,qty,unit_price_eur,customer_name,customer_email,delivery_address,postal_code,city,country,requested_delivery,gift_wrap,comment
+2026-03-26,SHOP-44291,12,DOG-TOY-12,Jouet mâchouille pour chien taille M,1,24.90,Alice Martin,alice.martin@gmail.com,"3 rue des Fleurs",75011,Paris,FR,2026-04-02,non,
+2026-03-26,SHOP-44292,47,CAT-TREE-47,Arbre à chat 5 niveaux coloris gris,2,89.00,Bob Dupont,bob.dupont@orange.fr,"12 allée des Pins",69003,Lyon,FR,2026-04-05,oui,Livraison en point relais si absent
+2026-03-26,SHOP-44293,8,BIRD-CAGE-8,Cage perroquet XL avec accessoires,1,149.00,Claire Leblanc,c.leblanc@free.fr,"8 impasse du Moulin",44000,Nantes,FR,2026-03-30,non,Fragile
+2026-03-26,SHOP-44294,93,FISH-TANK-93,Aquarium 120L complet eclairage LED,1,210.00,David Moreau,dmoreau@yahoo.fr,"Residence Les Acacias Bat C",31000,Toulouse,FR,2026-04-10,non,Appeler avant livraison
+2026-03-26,SHOP-44295,21,HAMSTER-KIT-21,Kit complet hamster cage roue litiere,3,38.50,Eve Rousseau,eve.rousseau@laposte.net,"Association Refuge du Coeur 5 rue Volta",67000,Strasbourg,FR,2026-04-02,non,Commande association

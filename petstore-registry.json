@@ -1,0 +1,96 @@
+{
+  "source": "https://petstore.swagger.io/v2/swagger.json",
+  "baseUrl": "http://localhost:8080/v2",
+  "endpoints": [
+    {
+      "id": "addPet",
+      "method": "POST",
+      "path": "/pet",
+      "summary": "Add a new pet to the store",
+      "description": "Creates a new pet entry. Triggered by: intake forms, admission documents, registration sheets, new animal profiles, shelter entry records, documents providing full details (name, species, breed, health, status) for an animal not yet in the system.",
+      "requiredFields": ["name", "photoUrls"],
+      "tags": ["pet", "create", "add", "new", "register", "animal", "intake", "admission", "enregistrement", "fiche", "formulaire", "shelter", "refuge"]
+    },
+    {
+      "id": "updatePet",
+      "method": "PUT",
+      "path": "/pet",
+      "summary": "Update an existing pet",
+      "description": "Updates an existing pet's information by ID. Triggered by: correction forms, status change requests, update notices, documents that reference an existing pet and modify specific fields (e.g. new status, weight change, transfer).",
+      "requiredFields": ["id", "name"],
+      "tags": ["pet", "update", "modify", "edit", "change", "correction", "transfer", "mise a jour"]
+    },
+    {
+      "id": "findPetsByStatus",
+      "method": "GET",
+      "path": "/pet/findByStatus",
+      "summary": "Finds pets by status",
+      "description": "Returns all pets matching a given status: available, pending or sold",
+      "requiredFields": ["status"],
+      "tags": ["pet", "find", "search", "list", "status", "available", "pending", "sold"]
+    },
+    {
+      "id": "getPetById",
+      "method": "GET",
+      "path": "/pet/{petId}",
+      "summary": "Find pet by ID",
+      "description": "Returns a single pet by its numeric ID. Triggered by: lookup requests, search queries referencing a known pet ID, documents asking to retrieve or consult an existing record. NOT for documents that provide full data for a new animal.",
+      "requiredFields": ["petId"],
+      "tags": ["pet", "get", "fetch", "find", "lookup", "consult", "retrieve", "query"]
+    },
+    {
+      "id": "deletePet",
+      "method": "DELETE",
+      "path": "/pet/{petId}",
+      "summary": "Deletes a pet",
+      "description": "Permanently removes a pet from the store by ID. Triggered by: deletion requests, removal notices, euthanasia records, documents explicitly asking to remove an animal from the system.",
+      "requiredFields": ["petId"],
+      "tags": ["pet", "delete", "remove", "suppress", "retrait", "suppression"]
+    },
+    {
+      "id": "placeOrder",
+      "method": "POST",
+      "path": "/store/order",
+      "summary": "Place an order for a pet",
+      "description": "Creates a purchase order for a pet. Triggered by: adoption requests, purchase orders, reservation forms, documents expressing intent to acquire/adopt a specific pet.",
+      "requiredFields": ["petId", "quantity"],
+      "tags": ["order", "store", "buy", "purchase", "command", "basket", "adoption", "reservation", "commande"]
+    },
+    {
+      "id": "getInventory",
+      "method": "GET",
+      "path": "/store/inventory",
+      "summary": "Returns pet inventories by status",
+      "description": "Returns a map of pet counts grouped by their status. Triggered by: inventory reports, stock summaries, dashboard requests, documents asking for aggregate counts or statistics across all pets.",
+      "requiredFields": [],
+      "tags": ["inventory", "store", "stock", "count", "summary", "statistics", "rapport", "bilan"]
+    },
+    {
+      "id": "getOrderById",
+      "method": "GET",
+      "path": "/store/order/{orderId}",
+      "summary": "Find purchase order by ID",
+      "description": "Returns details of an existing order by its ID",
+      "requiredFields": ["orderId"],
+      "tags": ["order", "store", "find", "track", "status"]
+    },
+    {
+      "id": "createUser",
+      "method": "POST",
+      "path": "/user",
+      "summary": "Create user",
+      "description": "Creates a new user account. Triggered by: signup forms, employee registration, volunteer onboarding documents, documents providing personal details (name, email, phone) for a new user.",
+      "requiredFields": ["username"],
+      "tags": ["user", "create", "register", "account", "signup", "inscription", "benevole", "employe"]
+    },
+    {
+      "id": "getUserByName",
+      "method": "GET",
+      "path": "/user/{username}",
+      "summary": "Get user by username",
+      "description": "Returns a user profile by their username",
+      "requiredFields": ["username"],
+      "tags": ["user", "get", "find", "profile", "account"]
+    }
+  ]
+}
